@@ -26,3 +26,11 @@ assert.equal(total(['94.80','23.20','0']),11800);
 assert.equal(total(['1.01','0.99','0.10']),210);
 for(const invalid of ['', ' ', '-1','1e3','0.123','5.','NaN']) assert.equal(total([1,invalid,0]),null);
 console.log('PASS 200 distinct records, four CSV files, filters, decimals, zero and missing charges');
+const table=read('records.html');
+assert.equal((table.match(/<th scope="row">/g)||[]).length,200);
+for(const row of Object.values(rows).flat()){
+  assert.ok(table.includes('href="'+row.record+'">'+row.item+'</a></td><td>'+row.seller+'</td><td>'+row.price.toFixed(2)+'</td>'));
+}
+assert.equal((table.match(/pubhtml\?gid=/g)||[]).length,4);
+assert.ok(read('index.html').includes('href="records.html"'));
+console.log('PASS 200 visible table rows with matched seller, price and record URL');
