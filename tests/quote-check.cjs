@@ -34,3 +34,4 @@ for(const row of Object.values(rows).flat()){
 assert.equal((table.match(/pubhtml\?gid=/g)||[]).length,4);
 assert.ok(read('index.html').includes('href="records.html"'));
 console.log('PASS 200 visible table rows with matched seller, price and record URL');
+assert.equal((table.match(/pubhtml\?gid=\d{8,10}&amp;single=true/g)||[]).length,4);
