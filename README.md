@@ -2,6 +2,14 @@
 
 A versioned collection of practical checklists for reviewing shopping-agent links, spreadsheet references, and QC-photo evidence. It is maintained alongside [FindHaul](https://findhaul.com/), an independent research and discovery resource. FindHaul does not sell products, process payments, or guarantee sellers, listings, prices, or shipping outcomes.
 
+## Quote Check
+
+[Open the calculator](https://jk130363.github.io/findhaul-resource-repository/quote-check/) or open `docs/quote-check/index.html` after downloading the folder. Search by ID or garment and compare two quotes using whole cents. Blank, negative or incomplete charges leave the total unknown. Calculations run locally. Use Clear both quotes to remove saved amounts.
+
+The [FindHaul catalog](https://findhaul.com/data/owned/catalog.json) supplied 200 distinct item IDs across four category samples. Each CSV contains 50 seller listings with starting prices recorded on 23 November 2026. Group names identify guides. They do not establish agent acceptance, stock or price differences between providers. The original identifiers and source record links are included to help with rechecking.
+
+Run `node tests/quote-check.cjs` to check the arithmetic, search and sample integrity.
+
 ## Spreadsheet and link verification
 
 - Record the original publisher, source URL, and review date.

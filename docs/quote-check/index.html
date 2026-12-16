@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#153f37">
+<title>Quote Check | 200 spreadsheet records and a shipping cost comparison</title>
+<meta name="description" content="Search 200 dated clothing listings, match item and seller IDs and compare two delivered prices. Includes four FindHaul spreadsheet downloads and a calculator.">
+<link rel="canonical" href="https://jk130363.github.io/findhaul-resource-repository/quote-check/">
+<link rel="icon" href="./icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><img alt="" src="icon.svg" width="40" height="40"> FindHaul <span>Quote Check</span><a href="#sheets">Get the sheets ↓</a></div></header>
+<main class="wrap">
+<section class="intro"><small>FIELD NOTES &nbsp; / &nbsp; 23 NOV 2026</small><h1>What will it cost to deliver?</h1>
+<p>Find a listing and choose A or B. Compare fresh quotes for one item going to the same destination. You can use both columns for the same item.</p></section>
+<div class="split">
+<section class="paper" aria-labelledby="catalog"><h2 id="catalog">Search the sample</h2>
+<div class="pair"><label>Guide<select id="brand"><option value="">All 4 guides</option><option>KakoBuy</option><option>OopBuy</option><option>LitBuy</option><option>USFans</option></select></label><label>Max. start (CNY)<input inputmode="decimal" placeholder="Any" id="limit"></label></div>
+<label>Type, item ID or seller ID<input id="search" type="search" placeholder="Try jersey or 7571986712"></label>
+<div id="count" aria-live="polite">200 historical listings</div>
+<div id="list"></div><button id="more" type="button">Show more</button>
+</section>
+<section class="paper calculator" aria-labelledby="compare"><h2 id="compare">Compare quotes <small>CNY</small></h2>
+<p>Enter all three charges in yuan. Use 0 only for a confirmed free charge. Include each fee once.</p>
+<div id="quotes" class="pair"></div>
+<div id="answer" role="status">Enter the two quotes to compare.</div>
+<p id="local">Your entries stay in this browser. Changing a listing clears its figures.</p><button id="clear">Clear both quotes</button>
+</section>
+</div>
+<section id="sheets"><h2>Four spreadsheet guides</h2>
+<p>Each sample has 50 listings. The categories differ, so their prices cannot establish which agent costs less. Check availability, tax, fees and the exact option separately.</p><div class="grid">
+<article><h3>KakoBuy spreadsheet</h3>
+<p>Hoodies and sweatshirts · 10 sellers</p>
+<p>Two listings started at CNY 99. Item 7571986712 included style QS08, while 7572059950 had a different seller ID. Match the code and the chest measurement before comparing quotes.</p>
+<a href="https://docs.google.com/spreadsheets/d/13OgSB1wer6qjdub_hWZgKRy2ospV9fgVV0KpOiXfUgY">Google Sheet</a><a href="kakobuy-spreadsheet-sample.csv" download>CSV file ↓</a></article>
+<article><h3>OopBuy spreadsheet</h3>
+<p>Jerseys · 6 sellers</p>
+<p>Item 7713162729 started at CNY 115. Ask for the price with the exact name and number printed. Add a separate charge only if the seller excluded it from the jersey quote.</p>
+<a href="https://docs.google.com/spreadsheets/d/1rcCuV1zhR9AASi3ycdjWpuo8bcXtzBPc7rP4ulSUR2c">Google Sheet</a><a href="oopbuy-spreadsheet-sample.csv" download>CSV file ↓</a></article>
+<article><h3>LitBuy spreadsheet</h3>
+<p>Short sleeves and tees · 8 sellers</p>
+<p>FL-005 started at CNY 94.80 and item 7712824803 at CNY 118. A CNY 23.20 difference can disappear once you select a size and include delivery. Check units per pack first.</p>
+<a href="https://docs.google.com/spreadsheets/d/1VTFBEjlELGVoQTf7Z2IIn-ouovUtUUGflORIlmYQI4c">Google Sheet</a><a href="litbuy-spreadsheet-sample.csv" download>CSV file ↓</a></article>
+<article><h3>USFans spreadsheet</h3>
+<p>Jeans and trousers · 10 sellers</p>
+<p>For distressed jeans 7663482995, record the waist laid flat, the front rise and the inseam. Double a flat waist width only when comparing it with a full circumference.</p>
+<a href="https://docs.google.com/spreadsheets/d/1OaGQYqngA9HYwuzHNWHVkTgeIuH50-dqEQAfkazyiZw">Google Sheet</a><a href="usfans-spreadsheet-sample.csv" download>CSV file ↓</a></article>
+
+</div></section>
+<noscript>Use the links above to download the samples. Interactive search and calculation require JavaScript.</noscript>
+<footer>Independent research by <a href="https://findhaul.com/">FindHaul</a>. Seller prices recorded on 23 November 2026. No ordering or payment features.</footer>
+</main>
+<script src="math.js"></script><script src="records.js"></script><script src="app.js"></script>
+</body></html>
