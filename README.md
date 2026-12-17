@@ -2,6 +2,10 @@
 
 A versioned collection of practical checklists for reviewing shopping-agent links, spreadsheet references, and QC-photo evidence. It is maintained alongside [FindHaul](https://findhaul.com/), an independent research and discovery resource. FindHaul does not sell products, process payments, or guarantee sellers, listings, prices, or shipping outcomes.
 
+## Agent worksheets
+
+[Search 48 worksheets](https://jk130363.github.io/findhaul-resource-repository/spreadsheets/) by item or seller ID, see repeated references and download individual CSVs. The 43 seller sheets cover 77 distinct items in 129 rows. Four blank checklists and a dated shipping example complete the collection.
+
 ## Quote Check
 
 [Open the calculator](https://jk130363.github.io/findhaul-resource-repository/quote-check/) or open `docs/quote-check/index.html` after downloading the folder. Search by ID or garment and compare two quotes using whole cents. Blank, negative or incomplete charges leave the total unknown. Calculations run locally. Use Clear both quotes to remove saved amounts.
